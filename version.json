@@ -1,14 +1,14 @@
 {
-  "versionName": "0.16.1",
-  "buildNumber": 15,
-  "publishedAt": "2026-12-17T05:06:06Z",
+  "versionName": "0.16.2",
+  "buildNumber": 16,
+  "publishedAt": "2026-12-17T05:39:58Z",
   "releaseNotes": [
     "Correciones menores"
   ],
   "apks": {
     "arm64-v8a": {
-      "apkUrl": "https://github.com/ZadkielMouz/standpos-releases/releases/download/v0.16.1/standpos-0.16.1+15-arm64-v8a.apk",
-      "sha256": "167f7e219dadb788dc13cd3431d6a45e2562cebd121568fa1e83dbe9993ef7be",
+      "apkUrl": "https://github.com/ZadkielMouz/standpos-releases/releases/download/v0.16.2/standpos-0.16.2+16-arm64-v8a.apk",
+      "sha256": "06a40177583d5017ff75d70e856095ae58f67757b20dd73f76da48d1a34855f6",
       "fileSizeBytes": 22217370
     }
   }
