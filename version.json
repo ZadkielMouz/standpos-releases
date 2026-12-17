@@ -1,13 +1,15 @@
 {
-  "versionName": "0.16.0",
-  "buildNumber": 14,
-  "minBuildNumber": 13,
-  "apkUrl": "https://tu-usuario.github.io/standpos-ota/releases/standpos-0.16.0+14.apk",
-  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "fileSizeBytes": 28451200,
-  "publishedAt": "2026-12-16T12:00:00Z",
+  "versionName": "0.16.1",
+  "buildNumber": 15,
+  "publishedAt": "2026-12-17T05:06:06Z",
   "releaseNotes": [
-    "Nuevo sistema de actualizaciones automáticas OTA.",
-    "Mejoras de estabilidad en la sincronización P2P."
-  ]
+    "Correciones menores"
+  ],
+  "apks": {
+    "arm64-v8a": {
+      "apkUrl": "https://github.com/ZadkielMouz/standpos-releases/releases/download/v0.16.1/standpos-0.16.1+15-arm64-v8a.apk",
+      "sha256": "167f7e219dadb788dc13cd3431d6a45e2562cebd121568fa1e83dbe9993ef7be",
+      "fileSizeBytes": 22217370
+    }
+  }
 }
